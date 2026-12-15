@@ -1,6 +1,6 @@
 within Absolut.Media.LiBrH2O;
 function crystallizationtemperature_T
-  "Crystallization temperature of the H2O/LiBr solution as a function of T."
+  "LiBr mass fraction at crystallization as a function of solution temperature"
    //Based on SSC
   input Temperature T "Temperature of the solution";
   output MassFraction X_LiBr "LiBr mass fraction in the solution";

@@ -1,6 +1,6 @@
 ﻿within Absolut.Media.LiBrH2O.References;
 function specificEnthalpy_Kayta_TX_der
-  "Specific enthalpy of the H2O/LiBr solution as a function of T and X_LiBr"
+  "Specific enthalpy of the H2O/LiBr solution as a function of T and X_H2O"
   //Y. Kaita, 2001, Thermodynamic properties of lithium bromide-water solutions at high temperatures”
   input Temperature T "Temperature [K] of the solution";
   input MassFraction X_H2O "Water mass fraction in the solution";

@@ -1,6 +1,6 @@
 within Absolut.Media.LiBrH2O.References;
 function density_Chua_TX_der
-  "Density of the H2O/LiBr solution as a function of T and X_LiBr"
+  "Density of the H2O/LiBr solution as a function of T and X_H2O"
   input Modelica.Units.SI.Temperature T "Temperature [K] of the solution";
   input Modelica.Units.SI.MassFraction X_H2O
     "Water mass fraction in the solution";

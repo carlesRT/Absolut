@@ -1,6 +1,6 @@
 ﻿within Absolut.Media.LiBrH2O.References;
 function specificEnthalpy_Kayta_TX
-  "Specific enthalpy of the H2O/LiBr solution as a function of T and X_LiBr"
+  "Specific enthalpy of the H2O/LiBr solution as a function of T and X_H2O"
   //Y. Kaita, 2001, Thermodynamic properties of lithium bromide-water solutions at high temperatures”
   // There is but apparently a problem with its values! ...
   // Values do not match published values... see table 6 of reference!...

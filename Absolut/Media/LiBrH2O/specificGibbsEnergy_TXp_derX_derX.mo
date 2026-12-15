@@ -1,10 +1,10 @@
 within Absolut.Media.LiBrH2O;
 function specificGibbsEnergy_TXp_derX_derX
-  "Derivation respect to X_H2O of specificGibbsEnergy of the H2O/LiBr solution as a function of T, X_H2O and p"
+  "Second partial derivative of specific Gibbs energy with respect to LiBr mass percent"
   input Temperature T "Temperature [K] of the solution";
   input MassFraction X_H2O "Water mass fraction in the solution";
   input Modelica.Units.SI.Pressure p "Pressure in pascals";
-  output Real gderX2 "Derivative respect to X_H2O of the specific gibbs energy";
+  output Real gderX2 "Second partial derivative of specific Gibbs energy with respect to LiBr mass percent";
 protected
   MassFraction X_LiBr = 1 - X_H2O "LiBr mass fraction in the solution";
   Real pkPa = p/1000 "Pressure in kPa";

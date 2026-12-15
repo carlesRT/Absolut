@@ -11,18 +11,18 @@ model AbsorberDyn_heatport "Absorber with heat Transfer"
  parameter Boolean p_state = false "use p as a state" annotation(Dialog(tab="Advanced"));
 
  // Start values...
-  parameter Modelica.Units.SI.AbsolutePressure p_start = Medium_l.saturationPressure_TX(T_start,X_LiBr_start)
+  parameter Modelica.Units.SI.AbsolutePressure p_start = Medium_l.saturationPressure_TX(T_start, 1 - X_LiBr_start)
     "Initial liquid-vapor equilibrium pressure"
     annotation (Dialog(tab="Initialization"));
   parameter Modelica.Units.SI.Temperature T_start= Medium_l.temperature_Xp(1 -
       X_LiBr_start, p_start) "Initial liquid-vapor equilibrium temperature"
     annotation (Dialog(tab="Initialization"));
   parameter Modelica.Units.SI.MassFraction X_LiBr_start = 0.458
-    "Water content in solution" annotation ( Dialog(tab="Initialization"));
+    "Initial LiBr mass fraction in solution" annotation ( Dialog(tab="Initialization"));
 
   parameter Modelica.Units.SI.MassFraction X_v_start[Medium_v.nX] = {1}
   "Initial X of vapor medium"
-    annotation (Dialog(tab="Initialization", enable=Medium_l.nXi > 0));
+    annotation (Dialog(tab="Initialization", enable=Medium_v.nXi > 0));
   parameter Modelica.Units.SI.MassFraction X_l_start[Medium_l.nX] = {1 - X_LiBr_start, X_LiBr_start}
   "Initial X of liquid medium"
     annotation (Dialog(tab="Initialization", enable=Medium_l.nXi > 0));

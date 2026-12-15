@@ -1,6 +1,6 @@
 ﻿within Absolut.Media.LiBrH2O.References;
 function density_Chua_TX
-  "Return density from T, and X or XiDensity of the H2O/LiBr solution as a function of T and X_LiBr"
+  "Density of the H2O/LiBr solution as a function of T and X_H2O"
   //Chua, H. T. et. al. 2000. “Improved Thermodynamic Property Fields of LiBr-H2O Solution"
   input Modelica.Units.SI.Temperature T "Temperature [K] of the solution";
   input Modelica.Units.SI.MassFraction X_H2O

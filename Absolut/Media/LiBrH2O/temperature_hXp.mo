@@ -2,8 +2,8 @@ within Absolut.Media.LiBrH2O;
 function temperature_hXp
   "Temperature of the LiBr+H2O solution as a function of h, X_H2O and p"
   input Modelica.Units.SI.SpecificEnthalpy h "Enthalpy of the solution";
-  input MassFraction X_H2O "LiBr mass fraction in the solution";
-  input Modelica.Units.SI.Pressure p "Saturated pressure of the solution";
+  input MassFraction X_H2O "Water mass fraction in the solution";
+  input Modelica.Units.SI.Pressure p "Pressure of the solution";
   output Temperature T "Temperature of the LiBr solution";
 
 protected

@@ -1,6 +1,6 @@
 ﻿within Absolut.Media.LiBrH2O.References;
 function specificHeatCapacity_Patterson_TX
-  "Specific enthalpy of the H2O/LiBr solution as a function of T and X_LiBr"
+  "Specific heat capacity of the H2O/LiBr solution as a function of T and X_H2O"
   //Kaita, Y. 2001. “Thermodynamic Properties of Lithium Bromide - Water Solutions at High Temperatures”
   // Based on Patterson correlation!
 

@@ -372,7 +372,7 @@ model AHP_pump_hex_extended_compressorLowP
 
   parameter Modelica.Units.SI.Volume gen_V_l_start=0.5*gen.V
     "Initial volume of the liquid medium" annotation(Dialog(group="Generator",tab = "Initialization"));
-  parameter Modelica.Units.SI.AbsolutePressure gen_p_start = Medium_sol.saturationPressure_TX(gen_T_start,gen_X_LiBr_start)
+  parameter Modelica.Units.SI.AbsolutePressure gen_p_start = Medium_sol.saturationPressure_TX(gen_T_start, 1 - gen_X_LiBr_start)
     "Initial liquid-vapor equilibrium pressure"  annotation(Dialog(group="Generator",tab = "Initialization"));
 
   parameter Modelica.Units.SI.ThermalConductance abs_UA= 1000 "in W/K" annotation(Dialog(group="Absorber"));
@@ -386,11 +386,11 @@ model AHP_pump_hex_extended_compressorLowP
       abs_X_LiBr_start, abs_p_start)
     "Initial liquid-vapor equilibrium temperature"  annotation(Dialog(group="Absorber", tab = "Initialization"));
 
-  parameter Modelica.Units.SI.AbsolutePressure abs_p_start = Medium_sol.saturationPressure_TX(abs_T_start,abs_X_LiBr_start)
+  parameter Modelica.Units.SI.AbsolutePressure abs_p_start = Medium_sol.saturationPressure_TX(abs_T_start, 1 - abs_X_LiBr_start)
     "Initial liquid-vapor equilibrium pressure"  annotation(Dialog(group="Absorber", tab = "Initialization"));
 
   parameter Modelica.Units.SI.MassFraction abs_X_LiBr_start = 0.458
-    "Water content in solution"  annotation(Dialog(group="Absorber", tab = "Initialization"));
+    "Initial LiBr mass fraction in solution"  annotation(Dialog(group="Absorber", tab = "Initialization"));
 
   parameter Modelica.Units.SI.Volume abs_V_l_start=0.5*abs.V
     "Initial volume of the liquid medium"  annotation(Dialog(group="Absorber", tab = "Initialization"));

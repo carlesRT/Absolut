@@ -1,7 +1,7 @@
 within Absolut.Media.LiBrH2O;
 function temperature_Xp
-  "Dew point of the LiBr+H2O solution as a function of T and X_LiBr"
-  input MassFraction X_H2O "LiBr mass fraction in the solution";
+  "Solution equilibrium temperature at a given water mass fraction and pressure"
+  input MassFraction X_H2O "Water mass fraction in the solution";
   input Modelica.Units.SI.Pressure p "Saturated pressure of the solution";
   output Temperature T "Temperature of the LiBr solution";
 

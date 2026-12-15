@@ -1,5 +1,5 @@
 within Absolut.Media.LiBrH2O.References;
-function saturationPressure_Kaita_TX_der "Vapour pressure of the H2O/LiBr solution as a function of T and X_LiBr.
+function saturationPressure_Kaita_TX_der "Vapour pressure of the H2O/LiBr solution as a function of T and X_H2O.
 Based on Uemura and Hasaba"
   input Temperature T "Temperature [K] of the solution";
   input MassFraction X_H2O "Water mass fraction in the solution";

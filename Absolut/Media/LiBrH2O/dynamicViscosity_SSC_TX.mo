@@ -1,6 +1,6 @@
 ﻿within Absolut.Media.LiBrH2O;
 function dynamicViscosity_SSC_TX
-  "Dynamic viscosity of the H2O/LiBr solution as a function of T and X_LiBr"
+  "Dynamic viscosity of the H2O/LiBr solution as a function of T and X_H2O"
   //Based on SSC, i.e. http://fchart.com/ees/libr_help/ssclibr.pdf
   // Example calculation T = 25 °C, X = 0.5, --> = 3.807 cP = 0.003807 Pa.s.
   input Temperature T "Temperature in K of the solution";

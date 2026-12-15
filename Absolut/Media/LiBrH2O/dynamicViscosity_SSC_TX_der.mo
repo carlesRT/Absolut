@@ -2,9 +2,9 @@ within Absolut.Media.LiBrH2O;
 function dynamicViscosity_SSC_TX_der
   "Derivative of dynamic viscosity"
   input Temperature T "Temperature in K of the solution";
-  input MassFraction X_H2O "LiBr mass fraction in the solution";
+  input MassFraction X_H2O "Water mass fraction in the solution";
   input Real der_T "Derivative of temperature in K of the solution";
-  input Real der_X_H2O "Derivative of LiBr mass fraction in the solution";
+  input Real der_X_H2O "Derivative of water mass fraction in the solution";
   output Real der_eta "Dynamic viscosity";
 protected
   MassFraction X_LiBr = 1 - X_H2O "LiBr mass fraction in the solution";

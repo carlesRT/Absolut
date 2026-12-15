@@ -1,6 +1,6 @@
 ﻿within Absolut.Media.LiBrH2O.References;
 function dewPoint_McNelly_TX
-  "Dew point of the LiBr+H2O solution as a function of T and X_LiBr"
+  "Dew point of the LiBr+H2O solution as a function of T and X_H2O"
   //McNeely, Lowell A. 1979. “Thermodynamic Properties of Aqueous Solutions of Lithium Bromide.”
   input Temperature T "Temperature [K] of the solution";
   input MassFraction X_H2O "Water mass fraction in the solution";

@@ -1,8 +1,8 @@
 within Absolut.Media.LiBrH2O.References;
 function temperature_ThermoSysPro_hX_der
-  "Temperature of the H2O/LiBr solution as a function of h and X_LiBr (ThermoSysPro)"
+  "Temperature of the H2O/LiBr solution as a function of h and X_H2O (ThermoSysPro)"
   input SpecificEnthalpy h "Specific enthazlpy of the solution";
-  input MassFraction X_H2O "Waer mass fraction in the solution";
+  input MassFraction X_H2O "Water mass fraction in the solution";
   input Real der_h "Derivative of specific enthazlpy of the solution";
   input Real der_X_H2O "Derivative of water mass fraction in the solution";
   output Real der_T "Derivative of temperature";

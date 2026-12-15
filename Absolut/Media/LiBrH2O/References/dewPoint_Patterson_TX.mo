@@ -1,6 +1,6 @@
 ﻿within Absolut.Media.LiBrH2O.References;
 function dewPoint_Patterson_TX
-  "Dew point of the LiBr+H2O solution as a function of T and X_LiBr"
+  "Dew point of the LiBr+H2O solution as a function of T and X_H2O"
   //Proposed equation by Y. Kaita (2001) Thermodynamic proeprties of lithium ...”
   input Temperature T "Temperature [K] of the solution";
   input MassFraction X_H2O "Water mass fraction in the solution";

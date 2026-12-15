@@ -5,12 +5,12 @@ function specificGibbsEnergy_TXp_derp_der
   input MassFraction X_H2O "Water mass fraction in the solution";
   input Modelica.Units.SI.Pressure p "Pressure in pascals";
   input Real der_T "Temperature [K] of the solution";
-  input Real der_X_H2O "Water mass fraction in the solution";
+  input Real der_X_H2O "Derivative of water mass fraction in the solution";
   input Real der_p "der p";
   output Real der_gderp "Specific gibbs energy of the solution";
 protected
   MassFraction X_LiBr = 1 - X_H2O "LiBr mass fraction in the solution";
-  Real der_X_LiBr = -der_X_H2O "LiBr mass fraction in the solution";
+  Real der_X_LiBr = -der_X_H2O "Derivative of LiBr mass fraction in the solution";
   Real pkPa = p/1000 "Pressure in kPa";
   constant Real[5] A = {5.506219979e3, 5.213228937e2, 7.774930356, -4.575233382e-2, -5.792935726e2};
   constant Real[5] B = {1.452749674e2, -4.984840771e-1, 8.83691918e-2, -4.870995781e-4, -2.905161205};

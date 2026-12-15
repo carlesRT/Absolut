@@ -14,7 +14,7 @@ model AbsorberStatic_wHT_UAfix_TypeII "Absorber with heat Transfer"
       X_LiBr_start, p_start) "Initial liquid-vapor equilibrium temperature"
     annotation (Dialog(tab="Initialization"));
   parameter Modelica.Units.SI.MassFraction X_LiBr_start
-    "Water content in solution" annotation (Dialog(tab="Initialization"));
+    "Initial LiBr mass fraction in solution" annotation (Dialog(tab="Initialization"));
 
 //PORTS
 Modelica.Fluid.Interfaces.FluidPort_a port_v(redeclare package Medium = Medium_v)

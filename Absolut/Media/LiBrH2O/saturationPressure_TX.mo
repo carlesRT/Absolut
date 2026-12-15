@@ -1,5 +1,5 @@
 within Absolut.Media.LiBrH2O;
-function saturationPressure_TX "Vapour pressure of the H2O/LiBr solution as a function of T and X_X2O"
+function saturationPressure_TX "Vapour pressure of the H2O/LiBr solution as a function of T and X_H2O"
   input Temperature T "Temperature in K of the solution";
   input MassFraction X_H2O "Water mass fraction in the solution";
   // outputs

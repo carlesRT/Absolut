@@ -30,6 +30,6 @@ algorithm
   end if;
 
   annotation (Documentation(info="<html>
-<p>Notice that hese function is defined within X_LiBr = <span style=\"font-family: Courier New;\">0.4847 </span>and X_LiBr = <span style=\"font-family: Courier New;\">7191</span>.</p>
+<p>Notice that hese function is defined within X_LiBr = <span style=\"font-family: Courier New;\">0.4847 </span>and X_LiBr = <span style=\"font-family: Courier New;\">0.7191</span>.</p>
 </html>"));
 end crystallizationtemperature_X;

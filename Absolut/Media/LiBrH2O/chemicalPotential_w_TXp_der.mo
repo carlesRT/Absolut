@@ -5,7 +5,7 @@ function chemicalPotential_w_TXp_der
   input MassFraction X_H2O "Water mass fraction in the solution";
   input Modelica.Units.SI.Pressure p "Pressure in pascals";
   input Real der_T "Temperature difference of the solution";
-  input Real der_X_H2O "Water mass fraction in the solution";
+  input Real der_X_H2O "Derivative of water mass fraction in the solution";
   input Real der_p "Pressure";
   output Real der_m_w "Chemical potential water";
 protected

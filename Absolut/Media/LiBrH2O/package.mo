@@ -41,7 +41,7 @@ package LiBrH2O "H2O + LiBr"
     extends Modelica.Icons.Function;
     input AbsolutePressure p "Pressure";
     input Temperature T "Temperature";
-    input MassFraction X[:] "Mass fractions";
+    input MassFraction X[:] "Mass fractions {water, LiBr} or independent mass fraction {water}";
     output ThermodynamicState state "Thermodynamic state record";
   algorithm
     state:=if size(X, 1) == nX then
@@ -54,7 +54,7 @@ package LiBrH2O "H2O + LiBr"
     extends Modelica.Icons.Function;
     input AbsolutePressure p "Pressure";
     input SpecificEnthalpy h "Specific enthazlpy of the solution";
-    input MassFraction X[:] "Mass fractions";
+    input MassFraction X[:] "Mass fractions {water, LiBr} or independent mass fraction {water}";
     output ThermodynamicState state "Thermodynamic state record";
   algorithm
   state := if size(X, 1) == nX then ThermodynamicState(
@@ -80,7 +80,7 @@ package LiBrH2O "H2O + LiBr"
     extends Modelica.Icons.Function;
     input Density d "Density";
     input Temperature T "Temperature";
-    input MassFraction X[:] "Mass fractions";
+    input MassFraction X[:] "Mass fractions {water, LiBr} or independent mass fraction {water}";
     output ThermodynamicState state "Thermodynamic state record";
   algorithm
     state:=if size(X, 1) == nX then

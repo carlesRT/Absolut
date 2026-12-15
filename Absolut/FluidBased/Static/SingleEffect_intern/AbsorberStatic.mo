@@ -13,7 +13,7 @@ model AbsorberStatic
     "Initial liquid-vapor equilibrium temperature"
     annotation (Dialog(tab="Initialization"));
   parameter Modelica.Units.SI.MassFraction X_LiBr_start
-    "Water content in solution" annotation (Dialog(tab="Initialization"));
+    "Initial LiBr mass fraction in solution" annotation (Dialog(tab="Initialization"));
 
 //PORTS
   Modelica.Fluid.Interfaces.FluidPort_b port_v(redeclare package Medium = Medium_v)
