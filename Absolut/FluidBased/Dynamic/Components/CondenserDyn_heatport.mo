@@ -79,7 +79,7 @@ model CondenserDyn_heatport "Condenser with heat Transfer"
    // Initialization
   parameter Modelica.Units.SI.MassFraction X_v_start[Medium_v.nX] = Medium_v.X_default
   "Initial X of vapor medium"
-    annotation (Dialog(tab="Initialization", enable=Medium_l.nXi > 0));
+    annotation (Dialog(tab="Initialization", enable=Medium_v.nXi > 0));
   parameter Modelica.Units.SI.MassFraction X_l_start[Medium_l.nX] = Medium_l.X_default
   "Initial X of liquid medium"
     annotation (Dialog(tab="Initialization", enable=Medium_l.nXi > 0));

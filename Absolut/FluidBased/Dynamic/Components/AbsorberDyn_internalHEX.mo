@@ -24,7 +24,7 @@ model AbsorberDyn_internalHEX "Absorber with heat Transfer"
 
   parameter Modelica.Units.SI.MassFraction X_v_start[Medium_v.nX] = {1}
   "Initial X of vapor medium"
-    annotation (Dialog(tab="Initialization", enable=Medium_l.nXi > 0));
+    annotation (Dialog(tab="Initialization", enable=Medium_v.nXi > 0));
   parameter Modelica.Units.SI.MassFraction X_l_start[Medium_l.nX] = {1 - X_LiBr_start, X_LiBr_start}
   "Initial X of liquid medium"
     annotation (Dialog(tab="Initialization", enable=Medium_l.nXi > 0));
