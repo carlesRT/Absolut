@@ -8,9 +8,9 @@ model GeneratorDyn_internalHEX "Generator with heat Transfer"
 
 parameter Boolean use_vaporization = false "Add vaporization eq. (dh * der(m_v)) to correct energy balance equation and improve consistency." annotation(Dialog(tab="Advanced"));
 parameter Boolean m_state = false "use mass as a state" annotation(Dialog(tab="Advanced"));
-parameter Boolean mXLiBr_state = false "use mass as a state" annotation(Dialog(tab="Advanced"));
-parameter Boolean U_state = false "use mass as a state" annotation(Dialog(tab="Advanced"));
-parameter Boolean p_state = false "use mass as a state" annotation(Dialog(tab="Advanced"));
+parameter Boolean mXLiBr_state = false "use LiBr mass as a state" annotation(Dialog(tab="Advanced"));
+parameter Boolean U_state = false "use internal energy as a state" annotation(Dialog(tab="Advanced"));
+parameter Boolean p_state = false "use pressure as a state" annotation(Dialog(tab="Advanced"));
  // Start values...
   parameter Modelica.Units.SI.AbsolutePressure p_start= Medium_l.saturationPressure_TX(T_start, 1 - X_LiBr_start)
     "Initial liquid-vapor equilibrium pressure"

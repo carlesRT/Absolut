@@ -3,7 +3,7 @@ function pressure_dTX
   "Pressure of the LiBr+H2O solution as a function of density, Temperature and X_H2O"
   input Modelica.Units.SI.Density d "Density of the solution";
   input Temperature T "Temperature of the LiBr solution";
-  input MassFraction X_H2O "LiBr mass fraction in the solution";
+  input MassFraction X_H2O "Water mass fraction in the solution";
 
   output Modelica.Units.SI.Pressure p "Saturated pressure of the solution";
 
