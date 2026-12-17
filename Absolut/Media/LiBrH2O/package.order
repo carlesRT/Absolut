@@ -63,8 +63,6 @@ specificGibbsEnergy_TXp_derp_der_der
 chemicalPotential_w_TXp
 chemicalPotential_w_TXp_der
 chemicalPotential_s_TXp
-pressure_dTX
-pressure_dTX_func
 temperature_hXp
 temperature_hXp_func
 temperature_Xp

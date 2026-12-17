@@ -19,8 +19,9 @@ package LiBrH2O "H2O + LiBr"
   redeclare replaceable model extends BaseProperties(
     p(each stateSelect =  if preferredMediumStates then StateSelect.prefer else StateSelect.default),
     T(each stateSelect =  if preferredMediumStates then StateSelect.prefer else StateSelect.default),
-    Xi(each stateSelect = if preferredMediumStates then StateSelect.prefer else StateSelect.default))
+    Xi(each stateSelect = if preferredMediumStates then StateSelect.prefer else StateSelect.default)
 
+)
   equation
     R_s = 0;
     MM = 1 / (((1-X[1])/MM_LiBr) + (X[1]/MM_H2O));
@@ -76,16 +77,18 @@ package LiBrH2O "H2O + LiBr"
   end setState_phX;
 
   redeclare function setState_dTX
-    "Return thermodynamic state from d, T, and X or Xi"
+    "(Unsupported). Return thermodynamic state from d, T, and X or Xi"
     extends Modelica.Icons.Function;
     input Density d "Density";
     input Temperature T "Temperature";
     input MassFraction X[:] "Mass fractions {water, LiBr} or independent mass fraction {water}";
     output ThermodynamicState state "Thermodynamic state record";
   algorithm
-    state:=if size(X, 1) == nX then
-      ThermodynamicState(p=pressure_dTX(d,T,X[1]), T=T, X=X) else
-      ThermodynamicState(p=pressure_dTX(d,T,X[1]), T=T, X=cat(1, X, {1 - sum(X)}));
+      assert(false, "Absolut.Media.LiBrH2O.setState_dTX cannot determine pressure from d, T and X." +
+        "Liquid density depends only on T and X " +
+        "(see Absolut.Media.LiBrH2O.density_SSC_TXp). " +
+        "Use setState_pTX(p, T, X) or setState_phX(p, h, X). " +
+        "For a saturated solution, obtain p from saturationPressure_TX(T, X[1]).");
   end setState_dTX;
 
   redeclare function extends pressure
