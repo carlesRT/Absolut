@@ -1,6 +1,6 @@
 within Absolut.Media.LiBrH2O;
 function density_SSC_TXp_der
-  "Derivative of density function for H2O/LiBr solution as a function of T, X_H2O and p"
+  "Derivative of density function for H2O/LiBr solution as a function of T and X_H2O"
   input Modelica.Units.SI.Temperature T "Temperature in K of the solution";
   input Modelica.Units.SI.MassFraction X_H2O
     "Water mass fraction in the solution";

@@ -121,7 +121,7 @@ package LiBrH2O "H2O + LiBr"
   end specificEntropy;
 
   redeclare function extends density
-  "Density"
+  "Liquid solution density from temperature and water mass fraction."
   algorithm
     d := Absolut.Media.LiBrH2O.density_SSC_TXp(state.T, state.X[1], state.p);
     annotation(Inline=true, smoothOrder = 10);
@@ -143,7 +143,7 @@ package LiBrH2O "H2O + LiBr"
   end specificHeatCapacityCp;
 
     redeclare function extends specificInternalEnergy
-          "Specific heat capacity at constant pressure | turns infinite in two-phase region! | use setState_phX function for input"
+          "Return specific internal energy of the liquid H2O/LiBr solution as a function of the thermodynamic state"
 
     algorithm
     u := specificEnthalpy(state) - pressure(state)/density(state);
