@@ -7,7 +7,7 @@ function specificGibbsEnergy_TXp
   output SpecificEnergy g "Specific gibbs energy of the solution";
 protected
   MassFraction X_LiBr = max(0,1 - X_H2O) "LiBr mass fraction in the solution. Add max?";
-  Real pkPa = p/1000 "Pressure in kPa";
+  Real pkPa( unit="kPa") = p/1000 "Pressure in kPa";
   constant Real[5] A = {5.506219979e3, 5.213228937e2, 7.774930356, -4.575233382e-2, -5.792935726e2};
   constant Real[5] B = {1.452749674e2, -4.984840771e-1, 8.83691918e-2, -4.870995781e-4, -2.905161205};
   constant Real[5] C = {2.648364473E-2, -2.311041091E-3, 7.559736620E-6, -3.763934193E-8, 1.176240649E-3};

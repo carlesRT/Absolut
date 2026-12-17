@@ -7,13 +7,13 @@ function specificInternalEnergy_TXp
   output SpecificEnergy u "Specific gibbs energy of the solution";
 
 protected
-  Modelica.Units.SI.Pressure pkPa=p/1000 "Pressure in kPa";
+  Real pkPa( unit="kPa") =p/1000 "Pressure in kPa";
 
 algorithm
   u := Absolut.Media.LiBrH2O.specificEnthalpy_SSC_TXp(
     T,
     X_H2O,
-    p) - p*Absolut.Media.LiBrH2O.specificGibbsEnergy_TXp_derp(
+    p) - pkPa*Absolut.Media.LiBrH2O.specificGibbsEnergy_TXp_derp(
     T,
     X_H2O,
     p);
