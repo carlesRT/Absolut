@@ -1,6 +1,6 @@
 within Absolut.Media.LiBrH2O;
 function specificHeatCapacity_SSC_TXp_derp
-  "Specific heat capacity of the H2O/LiBr solution as a function of T and X_LiBr"
+  "Specific heat capacity of the H2O/LiBr solution as a function of T, X_H2O and p"
   // Based on SSC correlation!
   input Temperature T "Temperature in K of the solution";
   input MassFraction X_H2O "Water mass fraction in the solution";
